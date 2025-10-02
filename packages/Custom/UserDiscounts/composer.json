@@ -1,0 +1,24 @@
+{
+  "name": "custom/user-discounts",
+  "description": "A Laravel package for user-level discounts",
+  "type": "library",
+  "autoload": {
+    "psr-4": {
+      "Custom\\UserDiscounts\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^8.1",
+    "illuminate/support": "^11.0",
+    "illuminate/database": "^11.0"
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Custom\\UserDiscounts\\UserDiscountsServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
